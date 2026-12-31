@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" y="100" flipX="true" camx="-200" camy="-200" isPlayer="true" icon="icon-Marvin_Breakdown" color="#FB00B6" holdTime="5.2">
+	<anim name="idle" anim="Marfvas" loop="true"/>
+	<anim name="singLEFT" anim="Left" x="8.03" y="1.79"/>
+	<anim name="singDOWN" anim="Down" x="12.85" y="-10.18"/>
+	<anim name="singUP" anim="Up" x="-1.87" y="16.21"/>
+	<anim name="singRIGHT" anim="Right" x="-6.85" y="3.21"/>
+	<anim name="singLEFTmiss" anim="Misser" x="44.24" y="47.28"/>
+	<anim name="singDOWNmiss" anim="Misser" x="32.12" y="32.12"/>
+	<anim name="singUPmiss" anim="Misser" x="35.15" y="55.76"/>
+	<anim name="singRIGHTmiss" anim="Misser" x="25.46" y="49.7"/>
+</character>

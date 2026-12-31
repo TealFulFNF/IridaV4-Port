@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="0.72" camx="-80" camy="150" icon="icon-Jeffy_Piano" color="#FF008E" holdTime="6.8">
+	<anim name="idle" anim="Idle" loop="true"/>
+	<anim name="singLEFT" anim="Left" x="166.72" y="-20.06" fps="34"/>
+	<anim name="singDOWN" anim="Down" x="-86.33" y="-56.89" fps="34"/>
+	<anim name="singUP" anim="Up" x="-110.89" y="169.11" fps="34"/>
+	<anim name="singRIGHT" anim="Right" x="-56.11" y="-28.33" fps="34"/>
+</character>

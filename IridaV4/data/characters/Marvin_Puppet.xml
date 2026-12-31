@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character scale="1.05" flipX="true" camx="-25" camy="75" isPlayer="true" icon="icon-Marvin_Puppet" color="#B11F18" holdTime="4.5">
+	<anim name="idle" anim="Idle"/>
+	<anim name="singLEFT" anim="Left" x="70" y="-35"/>
+	<anim name="singDOWN" anim="Down" x="5" y="-40"/>
+	<anim name="singUP" anim="Up" x="-10" y="45"/>
+	<anim name="singRIGHT" anim="Right " x="-15" y="-35"/>
+	<anim name="singLEFTmiss" anim="Miss Left" x="70" y="-35"/>
+	<anim name="singDOWNmiss" anim="Miss Down" x="5" y="-40"/>
+	<anim name="singUPmiss" anim="Miss Up" x="-10" y="45"/>
+	<anim name="singRIGHTmiss" anim="Miss Right" x="-15" y="-35"/>
+</character>

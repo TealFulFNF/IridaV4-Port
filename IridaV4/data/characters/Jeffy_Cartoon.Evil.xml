@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Jeffy_Cartoon_Evil" scale="1.22" camx="-300" camy="-75" icon="icon-Jeffy_Cartoon_Evil" color="#FF7842" holdTime="4.5">
+	<anim name="singLEFT" anim="Symbol 23 instance" x="253.68" y="26.18"/>
+	<anim name="singDOWN" anim="Symbol 9 instance" x="26.77" y="-69.09"/>
+	<anim name="singUP" anim="Symbol 31 instance" x="-69.74" y="235.15"/>
+	<anim name="singRIGHT" anim="Symbol 16 instance" x="-25.44" y="-58.15"/>
+	<anim name="scare" anim="Symbol 44 instance" x="-10" y="-50" loop="true"/>
+	<anim name="Laugh" anim="Symbol 39 instance 1" x="102.46" y="273.77"/>
+	<anim name="Snap" anim="Symbol 35 instance 1" x="-32.79" y="-48.36"/>
+	<anim name="danceLeft" anim="danceLeft instance 1"/>
+	<anim name="danceRight" anim="danceRight instance 1"/>
+</character>

@@ -1,0 +1,9 @@
+{
+  "params": [
+    {
+      "name": "Cutscene",
+      "type": "DropDown(['Intro'])",
+      "defaultValue": "Intro"
+    }
+  ]
+}

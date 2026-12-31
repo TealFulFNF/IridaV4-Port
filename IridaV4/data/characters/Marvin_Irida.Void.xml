@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Marvin_Irida_Void" flipX="true" camx="25" camy="80" isPlayer="true" icon="icon-Marvin_Irida" color="#B11F18" holdTime="8">
+	<anim name="idle" anim="MarvinIdle" loop="true"/>
+	<anim name="singLEFT" anim="MarvinLeft" x="178" y="-17"/>
+	<anim name="singDOWN" anim="MarvinDown" x="1" y="-26"/>
+	<anim name="singUP" anim="MarvinUp" x="20" y="119"/>
+	<anim name="singRIGHT" anim="MarvinRight" x="4" y="1"/>
+	<anim name="singLEFTmiss" anim="LeftMiss" x="178" y="-5"/>
+	<anim name="singDOWNmiss" anim="DownMiss" x="-22" y="-76"/>
+	<anim name="singUPmiss" anim="UpMiss" x="14" y="118"/>
+	<anim name="singRIGHTmiss" anim="RightMiss" x="-3" y="29"/>
+</character>

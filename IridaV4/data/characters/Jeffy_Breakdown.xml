@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character camx="-2200" camy="-2580" icon="icon-Jeffy_Breakdown" color="#FF2DCE" holdTime="5.2">
+	<anim name="idle" anim="Idle" loop="true"/>
+	<anim name="singLEFT" anim="Left" x="260" y="295"/>
+	<anim name="singDOWN" anim="Down" x="-60" y="-840"/>
+	<anim name="singUP" anim="Up" x="-35" y="880"/>
+	<anim name="singRIGHT" anim="Right" x="-440" y="15"/>
+</character>

@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-splashes>
+<splashes sprite="game/splashes/NOTE_splashesCartoonEvil" alpha="0.76" scale="1.18">
+	<strum id="0">
+		<anim name="splashleft1" anim="EvilNoteSplash" fps="24" x="0" y="0"/>
+	</strum>
+	<strum id="1">
+		<anim name="splashdown1" anim="EvilNoteSplash" fps="24" x="0" y="0"/>
+	</strum>
+	<strum id="2">
+		<anim name="splashup1" anim="EvilNoteSplash" fps="24" x="0" y="0"/>
+	</strum>
+	<strum id="3">
+		<anim name="splashright1" anim="EvilNoteSplash" fps="24" x="0" y="0"/>
+	</strum>
+</splashes>

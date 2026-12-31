@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Marvin_Cartoon_Evil" scale="1.26" flipX="true" camx="-420" camy="-100" isPlayer="true" icon="icon-Marvin_Cartoon_Evil" color="#B11F18" holdTime="4.5">
+	<anim name="singLEFT" anim="LeftMarvy" x="161.46" y="-2.51"/>
+	<anim name="singDOWN" anim="DownMarvy" x="28.24" y="-91.14"/>
+	<anim name="singUP" anim="UpMarvy" x="-37.44" y="231.9"/>
+	<anim name="singRIGHT" anim="RightMarvy" x="-8.55" y="4.17"/>
+	<anim name="singLEFTmiss" anim="LeftMiss" x="166.67" y="54.76"/>
+	<anim name="singDOWNmiss" anim="DownMiss" x="61.91" y="-72.22"/>
+	<anim name="singUPmiss" anim="MissUp" x="-36.51" y="232.54"/>
+	<anim name="singRIGHTmiss" anim="RightMiss" x="-12.7" y="27.78"/>
+	<anim name="danceLeft" anim="IdleMarvy" x="1"/>
+	<anim name="danceRight" anim="Idledowner" x="1"/>
+	<anim name="Run" anim="Symbol 80" x="-1.59" y="-27.78" loop="true"/>
+</character>

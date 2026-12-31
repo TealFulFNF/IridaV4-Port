@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="0.95" camx="-30" camy="110" icon="icon-Jeffy_Irida" color="#D99F28" holdTime="8">
+	<anim name="idle" anim="Jimmy Idle" loop="true"/>
+	<anim name="singLEFT" anim="Jimmy Left" x="499" y="-112"/>
+	<anim name="singDOWN" anim="Jimmy Down" x="-130" y="-138"/>
+	<anim name="singUP" anim="Jimmy Up" x="-135" y="30"/>
+	<anim name="singRIGHT" anim="Jimmy Right" x="-137" y="-122"/>
+</character>

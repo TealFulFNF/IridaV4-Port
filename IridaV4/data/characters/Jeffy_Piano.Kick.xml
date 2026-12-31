@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Jeffy_Piano_Kick" scale="0.72" camx="-80" camy="70" icon="icon-Jeffy_Piano" color="#FF008E">
+	<anim name="Kick" anim="Kick" x="55" y="142"/>
+</character>

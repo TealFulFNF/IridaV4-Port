@@ -1,0 +1,8 @@
+{
+	"name": "Irida V4",
+	"description": "A Codename Engine mod for Jeffy's Infinite Irida.",
+	"restart": true,
+	"runsGlobally": false,
+	"color": [97, 47, 94],
+	"iconFramerate": 24
+}

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="0.76" flipX="true" camx="-95" camy="-80" icon="icon-Jeffy_Cartoon" color="#FFFF00" holdTime="6.1" isGF="false">
+	<anim name="idle" anim="Idle"/>
+	<anim name="singUP" anim="Up" x="10" y="129"/>
+	<anim name="singLEFT" anim="Right" x="108" y="-13"/>
+	<anim name="singRIGHT" anim="Left" x="114" y="-46"/>
+	<anim name="singDOWN" anim="Down" x="-3" y="-28"/>
+</character>

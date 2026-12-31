@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character scale="0.76" camx="-240" camy="-35" isPlayer="true" icon="icon-Marvin_Cartoon" color="#FF0000" holdTime="6.1" isGF="false">
+	<anim name="idle" anim="Idle"/>
+	<anim name="singUP" anim="Up" x="15" y="44"/>
+	<anim name="singLEFT" anim="SingRight" x="124.79" y="8.58"/>
+	<anim name="singRIGHT" anim="SingLeft" x="46.63" y="-2.84"/>
+	<anim name="singDOWN" anim="SingDown" x="185.42" y="-11.63"/>
+	<anim name="singLEFTmiss" anim="RightMiss instance " x="124.79" y="8.58"/>
+	<anim name="singDOWNmiss" anim="DownMiss instance " x="185.42" y="-11.63"/>
+	<anim name="singUPmiss" anim="MissUp instance " x="15" y="44"/>
+	<anim name="singRIGHTmiss" anim="LeftMiss instance " x="46.63" y="-2.84"/>
+</character>

@@ -1,0 +1,31 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="irida" zoom="0.9">
+
+	<character name="Jeffy_Puppet.Void" x="425" y="-30"/>
+	<character name="Marvin_Puppet.Void" x="1525" y="45" flip="true"/>
+
+	<sprite name="p1_Portal" sprite="stages/p1/P1_Portal" x="-760" y="-1380" scroll="0.35"/>
+	<sprite name="p1_Background" sprite="stages/p1/P1_Background" x="-980" y="-1180" scroll="0.75"/>
+	<sprite name="p1_Thorns" sprite="stages/p1/P1_Thorns" x="-880" y="-1180" scroll="0.78"/>
+	<sprite name="p1_Platform" sprite="stages/p1/P1_Platform" x="-890" y="-1180"/>
+
+	<character name="Jeffy_Puppet" x="363" y="-30"/>
+	<character name="Marvin_Puppet" x="1463" y="45" flip="true"/>
+
+	<character name="Jeffy_Irida" x="-105" y="-285" scale="0.86" scrollx="1.06" scrolly="1.04"/>
+	<character name="Marvin_Irida.Void" x="1025" y="-95" scale="0.88" scrollx="1.06" scrolly="1.04" flip="true"/>
+	<character name="Marvin_Irida" x="1025" y="-95" scale="0.88" scrollx="1.06" scrolly="1.04" flip="true"/>
+
+	<character name="Rose_Cartoon" x="265" y="-555" scrollx="0.84"/>
+	<character name="Marvin_Cartoon" x="625" y="-580" scrollx="0.84" flip="true"/>
+	<character name="Jeffy_Cartoon" x="-675" y="-455" scrollx="0.84"/>
+
+	<character name="Jeffy_Cartoon.Evil" x="-630" y="-520" scrollx="0.85"/>
+	<character name="Marvin_Cartoon.Evil" x="700" y="-455" scrollx="0.85" flip="true"/>
+
+	<character name="Jeffy_Piano" x="810" y="470" scale="0.85" scrollx="0.9" scrolly="0.9" camyoffset="-70"/>
+	<character name="Marvin_Piano" x="3280" y="620" scale="0.73" scrollx="0.9" scrolly="0.9" camyoffset="-70" flip="true"/>
+
+	<character name="Jeffy_Breakdown" x="3160" y="3060"/>
+	<character name="Marvin_Breakdown" x="4424" y="3500" flip="true"/>
+</stage>

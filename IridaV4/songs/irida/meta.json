@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "Jeffy_Breakdown",
+	"difficulties": [
+		"normal"
+	],
+	"color": "#000000",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Irida",
+	"needsVoices": false,
+	"beatsPerMeasure": 4,
+	"bpm": 124
+}

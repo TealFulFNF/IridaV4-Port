@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Rose_Cartoon_Bop" scale="0.82" camx="-364" camy="-549" color="#D66D82" holdTime="6.1" isGF="true">
+	<anim name="idle" anim="BopLookingOtherWay instance 1" fps="24" loop="false"/>
+	<anim name="danceLeft" anim="BopLookingOtherWay instance 1" fps="24" loop="false"/>
+	<anim name="danceRight" anim="BopLookingOtherWay instance 1" fps="24" loop="false"/>
+	<anim name="danceLeft-lookLEFT" anim="Bop instance 1" fps="24" loop="false"/>
+	<anim name="danceRight-lookLEFT" anim="Bop instance 1" fps="24" loop="false"/>
+	<anim name="danceLeft-lookRIGHT" anim="BopLookingOtherWay instance 1" fps="24" loop="false"/>
+	<anim name="danceRight-lookRIGHT" anim="BopLookingOtherWay instance 1" fps="24" loop="false"/>
+	<anim name="lookRIGHT" anim="SwapR instance 1" fps="24" loop="false"/>
+	<anim name="lookLEFT" anim="SwapL instance 1" fps="24" loop="false"/>
+</character>

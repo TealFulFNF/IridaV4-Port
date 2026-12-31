@@ -1,0 +1,24 @@
+{
+	"params": [
+		{
+			"name": "Strumline Index (-1 = All)",
+			"type": "Int(-1, 32, 1)",
+			"defaultValue": -1
+		},
+		{
+			"name": "Duration (Steps)",
+			"type": "Float(0, 9999, 0.25, 2)",
+			"defaultValue": 8
+		},
+		{
+			"name": "Include Health Bar?",
+			"type": "Bool",
+			"defaultValue": true
+		},
+		{
+			"name": "Style",
+			"type": "DropDown(['Animated', 'Fade'])",
+			"defaultValue": "Animated"
+		}
+	]
+}

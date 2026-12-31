@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-splashes>
+<splashes sprite="game/splashes/NOTE_splashesPhase7" alpha="0.86" scale="1.1">
+	<strum id="0"><anim name="splashleft1" anim="FinalNoteSplash" fps="24" x="0" y="0"/></strum>
+	<strum id="1"><anim name="splashdown1" anim="FinalNoteSplash" fps="24" x="0" y="0"/></strum>
+	<strum id="2"><anim name="splashup1" anim="FinalNoteSplash" fps="24" x="0" y="0"/></strum>
+	<strum id="3"><anim name="splashright1" anim="FinalNoteSplash" fps="24" x="0" y="0"/></strum>
+</splashes>

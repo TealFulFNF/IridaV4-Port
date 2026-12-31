@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Marvin_Piano_Kicked" scale="0.72" flipX="true" camx="30" camy="60" isPlayer="true" icon="icon-Marvin_Piano" color="#6800FF">
+	<anim name="Kicked" anim="Kicked" x="3" y="55"/>
+</character>

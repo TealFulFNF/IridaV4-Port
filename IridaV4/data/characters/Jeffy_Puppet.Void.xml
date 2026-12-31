@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Jeffy_Puppet_Void" camx="-110" camy="-120" icon="icon-Jeffy_Puppet" color="#D99F29" holdTime="4.5">
+	<anim name="idle" anim="Idle"/>
+	<anim name="singLEFT" anim="Left" x="150"/>
+	<anim name="singDOWN" anim="Down" x="-10" y="-40"/>
+	<anim name="singUP" anim="Up" y="135"/>
+	<anim name="singRIGHT" anim="Right" x="-55" y="-55"/>
+</character>
